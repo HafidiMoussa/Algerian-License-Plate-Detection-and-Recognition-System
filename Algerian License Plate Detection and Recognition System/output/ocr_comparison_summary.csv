@@ -1,0 +1,13 @@
+Metric,Value
+Total Images,407
+EasyOCR Errors,0
+PaddleOCR Errors,0
+EasyOCR Avg Processing Time (ms),281.29
+PaddleOCR Avg Processing Time (ms),123.64
+EasyOCR Avg Confidence,0.4880
+PaddleOCR Avg Confidence,0.8591
+EasyOCR Avg Character Recognition Accuracy,0.5895
+PaddleOCR Avg Character Recognition Accuracy,0.6980
+EasyOCR Avg Character Count,12.014888337468983
+PaddleOCR Avg Character Count,11.119047619047619
+Ground Truth Avg Character Count,12.366093366093367
